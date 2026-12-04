@@ -67,21 +67,7 @@ Mở tab Maven ở cạnh phải màn hình -> bấm biểu tượng Reload All 
 
 Trong tab Maven, mở rộng snake-game -> Plugins -> javafx -> nhấp đúp chuột vào javafx:run để khởi chạy game.
 
-4. Hướng dẫn điều khiển
-Phím mũi tên hoặc W / A / S / D: Điều khiển hướng rắn.
 
-P: Tạm dừng / Tiếp tục chơi.
-
-SPACE: Chơi lại nhanh sau khi Game Over.
-
-5. Tích hợp vào ứng dụng tổng (GameHub)
-Để nhúng game vào giao diện menu chính của nhóm:
-
-Java
-SnakeGame snakeGame = new SnakeGame();
-Node gameView = snakeGame.createGameView(currentUserId); // Gắn Node vào vùng hiển thị chính
-// Khi thoát game về menu:
-snakeGame.stopGame();
 
 ---
 
