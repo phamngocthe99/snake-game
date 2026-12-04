@@ -85,11 +85,3 @@ snakeGame.stopGame();
 
 ---
 
-### 2. Đẩy file `README.md` vừa sửa lên GitHub
-
-Mở **Terminal** trong IntelliJ IDEA (`Alt + F12`) và chạy 3 lệnh sau để cập nhật trang chủ repository trên GitHub:
-
-```bash
-git add README.md
-git commit -m "Cap nhat huong dan cai dat va chay du an trong README"
-git push
